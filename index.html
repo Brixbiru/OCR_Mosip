@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple OCR Form Filler</title>
+    <!-- Using Tailwind CSS for clean styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* A simple style for the body to center the content */
+        body {
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f3f4f6; /* Light gray background */
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-lg">
+        <!-- 1. The initial view: Upload Section -->
+        <div id="upload-section">
+            <h1 class="text-2xl font-bold text-gray-800 text-center mb-4">Upload Document</h1>
+            <p class="text-center text-gray-600 mb-6">Select an image to automatically extract its content into a form.</p>
+            
+            <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                <input type="file" id="file-input" class="block w-full text-sm text-gray-500
+                    file:mr-4 file:py-2 file:px-4
+                    file:rounded-full file:border-0
+                    file:text-sm file:font-semibold
+                    file:bg-blue-50 file:text-blue-700
+                    hover:file:bg-blue-100"
+                />
+            </div>
+            
+            <button id="extract-btn" class="mt-6 w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-700 transition-colors">
+                Extract Data
+            </button>
+        </div>
+
+        <!-- 2. The second view: Form Section (initially hidden) -->
+        <div id="form-section" class="hidden">
+            <h2 class="text-2xl font-bold text-gray-800 text-center mb-4">Review and Edit</h2>
+            <p id="status-message" class="text-center mb-6"></p>
+            
+            <!-- The form will be built here by JavaScript -->
+            <form id="dynamic-form" class="space-y-4"></form>
+
+            <button id="submit-btn" class="mt-6 w-full bg-green-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-green-700 transition-colors">
+                Submit Form
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // All JavaScript logic has been removed as requested.
+        // You can add your API calls and form generation logic here.
+    </script>
+</body>
+</html>
+
